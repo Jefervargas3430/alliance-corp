@@ -3785,3 +3785,32 @@ em {
 :is(.publications-band,.question-band) .button.button:hover span {
   color:var(--cream)
 }
+
+/* ── Logotipo con imagen (Wordmark) ── */
+.wordmark {
+  letter-spacing:normal;
+  font:inherit;
+  color:currentColor;
+  align-items:center
+}
+
+.wordmark-logo {
+  aspect-ratio:1292/521;
+  background:currentColor;
+  -webkit-mask:var(--logo) center/contain no-repeat;
+  mask:var(--logo) center/contain no-repeat;
+  height:54px;
+  display:block
+}
+
+@media (max-width:1100px) {
+  .wordmark-logo {
+    height:48px
+  }
+}
+
+@media (max-width:560px) {
+  .wordmark-logo {
+    height:42px
+  }
+}
