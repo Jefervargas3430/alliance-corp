@@ -3776,12 +3776,12 @@ em {
   color:var(--ink)
 }
 
-:is(.publications-band,.question-band) .button,
-:is(.publications-band,.question-band) .button span {
+:is(.publications-band,.question-band) .button.button,
+:is(.publications-band,.question-band) .button.button span {
   color:var(--ink)
 }
 
-:is(.publications-band,.question-band) .button:hover,
-:is(.publications-band,.question-band) .button:hover span {
+:is(.publications-band,.question-band) .button.button:hover,
+:is(.publications-band,.question-band) .button.button:hover span {
   color:var(--cream)
 }
