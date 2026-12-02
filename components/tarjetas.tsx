@@ -71,9 +71,9 @@ export function TarjetaEvento({ evento }: { evento: Evento }) {
         <span className="eyebrow">{evento.etiqueta}</span>
         <h3>{evento.titulo}</h3>
         <p>{evento.bajada}</p>
-        <small>
-          {evento.modalidad} · {evento.horario}
-        </small>
+        {(evento.modalidad || evento.horario) && (
+          <small>{[evento.modalidad, evento.horario].filter(Boolean).join(" · ")}</small>
+        )}
       </div>
       <span className="event-arrow">↗</span>
     </Link>

@@ -32,9 +32,9 @@ export default async function EventoDetalle({ params }: Props) {
           <div className="breadcrumbs">
             <Link href="/eventos/">Eventos y actividades</Link>
             <span>/</span>
-            <span>{evento.archivado ? "Archivo 2026" : "Agenda"}</span>
+            <span>{evento.archivado ? `Archivo ${evento.anio}` : "Agenda"}</span>
           </div>
-          <span className="eyebrow">ALLIANCE CORP UPC · SEMINARIO ACADÉMICO</span>
+          <span className="eyebrow">ALLIANCE CORP UPC · {evento.tipo}</span>
           <h1>
             {titulo}
             {anio && (
@@ -54,10 +54,12 @@ export default async function EventoDetalle({ params }: Props) {
           </h2>
           <div className="event-facts">
             <span>
-              {evento.dias} {evento.mesAnio.split(" ")[0]}
+              {/^\d/.test(evento.dias)
+                ? `${evento.dias} ${evento.mesAnio.split(" ")[0]}`
+                : evento.mesAnio}
             </span>
-            <span>{evento.horario.toUpperCase()}</span>
-            <span>{evento.modalidad.toUpperCase()}</span>
+            {evento.horario && <span>{evento.horario.toUpperCase()}</span>}
+            {evento.modalidad && <span>{evento.modalidad.toUpperCase()}</span>}
           </div>
         </div>
         <img src={recurso(evento.imagen)} alt={evento.imagenAlt} />
@@ -65,8 +67,8 @@ export default async function EventoDetalle({ params }: Props) {
 
       <section className="container section event-detail-grid">
         <article className="prose">
-          <span className="eyebrow">ACERCA DEL SEMINARIO</span>
-          <h2>Las tendencias que conectan al derecho y la empresa.</h2>
+          <span className="eyebrow">ACERCA DE LA ACTIVIDAD</span>
+          <h2>{evento.encabezado}</h2>
           {evento.descripcion.map((parrafo, i) => (
             <p key={i}>{parrafo}</p>
           ))}

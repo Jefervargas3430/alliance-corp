@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { eventosArchivados, eventosProximos } from "@/data/eventos";
+import { aniosArchivo, eventosArchivados, eventosProximos } from "@/data/eventos";
 import { IntroPagina, TarjetaEvento, TituloSeccion } from "@/components/tarjetas";
 
 export const metadata: Metadata = {
@@ -32,9 +32,15 @@ export default function Eventos() {
           </div>
         )}
 
-        <TituloSeccion antetitulo="SEMINARIOS Y ENCUENTROS" titulo="Archivo 2026" />
-        {eventosArchivados.map((evento) => (
-          <TarjetaEvento key={evento.slug} evento={evento} />
+        {aniosArchivo.map((anio) => (
+          <div key={anio} className="event-archive-year">
+            <TituloSeccion antetitulo="SEMINARIOS Y ENCUENTROS" titulo={`Archivo ${anio}`} />
+            {eventosArchivados
+              .filter((evento) => evento.anio === anio)
+              .map((evento) => (
+                <TarjetaEvento key={evento.slug} evento={evento} />
+              ))}
+          </div>
         ))}
       </section>
     </>

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { recurso } from "@/lib/rutas";
-import { IntroPagina } from "@/components/tarjetas";
+import { IntroPagina, TituloSeccion } from "@/components/tarjetas";
+import { areasOrganizacion, coordinadores, directorioGeneral, periodo } from "@/data/equipo";
 
 export const metadata: Metadata = {
   title: "Equipo y autores",
@@ -37,8 +38,8 @@ export default function Equipo() {
             difusión de ideas.
           </p>
           <p>
-            Los perfiles individuales se incorporarán junto con las contribuciones y la información
-            del equipo. Cada publicación identificará su autoría.
+            Más abajo encontrarás al equipo del período {periodo}, organizado en un directorio
+            general y cinco áreas de trabajo. Cada publicación identificará su autoría.
           </p>
           <h3>Colaboradores</h3>
           <p>
@@ -48,6 +49,47 @@ export default function Equipo() {
           <Link className="button" href="/colabora/">
             Cómo contribuir <span>↗</span>
           </Link>
+        </div>
+      </section>
+
+      <section className="container section" id="organizacion">
+        <TituloSeccion antetitulo={`ORGANIZACIÓN · PERÍODO ${periodo}`} titulo="Quiénes hacen Alliance Corp" />
+
+        <div className="org-board">
+          <span className="eyebrow">DIRECTORIO GENERAL</span>
+          <ul>
+            {directorioGeneral.map((nombre) => (
+              <li key={nombre}>{nombre}</li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="org-grid">
+          {areasOrganizacion.map((area, i) => (
+            <article key={area.nombre}>
+              <span className="eyebrow">{String(i + 1).padStart(2, "0")} · ÁREA</span>
+              <h3>{area.nombre}</h3>
+              <p className="org-director">
+                <span>{area.director.cargo}</span>
+                {area.director.nombre}
+              </p>
+              <span className="org-label">Comisionados</span>
+              <ul>
+                {area.comisionados.map((nombre) => (
+                  <li key={nombre}>{nombre}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+
+        <div className="org-board org-coordinators">
+          <span className="eyebrow">EQUIPO DE COORDINADORES</span>
+          <ul>
+            {coordinadores.map((nombre) => (
+              <li key={nombre}>{nombre}</li>
+            ))}
+          </ul>
         </div>
       </section>
     </>

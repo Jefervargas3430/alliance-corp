@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { recurso } from "@/lib/rutas";
 import { IntroPagina, TituloSeccion } from "@/components/tarjetas";
+import { alianzas } from "@/data/alianzas";
 
 export const metadata: Metadata = {
   title: "Nosotros",
@@ -55,9 +56,9 @@ export default function Nosotros() {
           <span className="eyebrow">QUIÉNES SOMOS</span>
           <h2>Una conversación que empieza en las aulas.</h2>
           <p>
-            Alliance Corp es un grupo de estudios integrado por estudiantes de la Universidad
-            Peruana de Ciencias Aplicadas, dedicado al estudio del derecho corporativo, societario,
-            empresarial y financiero.
+            Fundado el 21 de abril de 2025, Alliance Corp es un grupo de estudios integrado por
+            estudiantes de la Universidad Peruana de Ciencias Aplicadas, dedicado al estudio del
+            derecho corporativo, societario, empresarial y financiero.
           </p>
           <p>
             Buscamos comprender cómo las reglas jurídicas influyen en la organización de las
@@ -82,26 +83,26 @@ export default function Nosotros() {
               Conectar.
             </h2>
             <p>
-              Promover el estudio del derecho de la empresa y los mercados mediante la
-              investigación, la publicación y la organización de actividades académicas. Conectamos
-              el análisis jurídico con la economía, las finanzas y la tecnología para desarrollar
-              una comprensión crítica de los problemas empresariales y contribuir a la formación de
-              estudiantes interesados en estas áreas.
+              Impulsar el desarrollo académico y profesional de los estudiantes en derecho
+              corporativo, societario, empresarial y financiero, mediante actividades formativas,
+              investigativas y de networking, creando un espacio de aprendizaje que conecte el
+              ámbito universitario con el profesional.
             </p>
           </div>
           <div>
             <span className="eyebrow">02 · NUESTRA VISIÓN</span>
             <h2>
-              Una comunidad
+              Un grupo
               <br />
-              que aporte
+              de estudio
               <br />
-              nuevas miradas.
+              de referencia.
             </h2>
             <p>
-              Consolidar una comunidad estudiantil de investigación y debate cuya producción
-              contribuya a comprender y mejorar el entorno jurídico de las empresas y los mercados
-              en el Perú, en diálogo con la experiencia internacional.
+              Ser el grupo de estudio universitario de referencia en derecho corporativo,
+              societario, empresarial y financiero, promoviendo la excelencia académica, la
+              innovación, el liderazgo estudiantil y el compromiso ético para el desarrollo
+              integral de nuestra comunidad.
             </p>
           </div>
         </div>
@@ -123,6 +124,19 @@ export default function Nosotros() {
           <Link className="text-link" href="/criterios-editoriales/">
             Criterios editoriales ↗
           </Link>
+        </div>
+      </section>
+
+      <section className="container section" id="alianzas">
+        <TituloSeccion antetitulo="ALIANZAS INSTITUCIONALES" titulo="Quienes nos acompañan" />
+        <div className="alliance-grid">
+          {alianzas.map((alianza) => (
+            <article key={alianza.nombre}>
+              <span className="eyebrow">{alianza.tipo}</span>
+              <h3>{alianza.nombre}</h3>
+              <p>{alianza.descripcion}</p>
+            </article>
+          ))}
         </div>
       </section>
     </>
