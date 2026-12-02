@@ -155,27 +155,30 @@
 }
 
 :root {
-  --cream:#f7f4eb;
-  --ink:#282720;
-  --coral:#ed725f;
-  --yellow:#f3df5d;
-  --soft:#eae5d7;
-  --line:#c9c3b5;
+  /* Paleta: vino 5B1111 · crema FDF0D5 · azul marino 003049 · tinta 101213 */
+  --cream:#fdf0d5;
+  --ink:#101213;
+  --wine:#5b1111;
+  --navy:#003049;
+  --coral:var(--wine);
+  --yellow:var(--navy);
+  --soft:#eee2c9;
+  --line:#c7bea9;
   --background:var(--cream);
   --foreground:var(--ink);
   --primary:var(--ink);
   --primary-foreground:var(--cream);
   --muted:var(--soft);
-  --muted-foreground:#625f55;
-  --ring:#a63d2e;
+  --muted-foreground:#5d5a52;
+  --ring:var(--wine);
   --border:var(--line);
   --radius:0;
   --card:var(--cream);
   --card-foreground:var(--ink);
   --popover:var(--cream);
   --popover-foreground:var(--ink);
-  --accent:var(--yellow);
-  --accent-foreground:var(--ink)
+  --accent:var(--navy);
+  --accent-foreground:var(--cream)
 }
 
 * {
@@ -243,7 +246,7 @@ a,button,input,select,summary,textarea {
 }
 
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible {
-  outline:2px solid #a63d2e
+  outline:2px solid #5b1111
 }
 
 img {
@@ -296,7 +299,7 @@ em {
 }
 
 .text-link:hover {
-  color:#a33a2e
+  color:#5b1111
 }
 
 .button {
@@ -369,7 +372,7 @@ em {
 
 .site-header {
   z-index:30;
-  background:#f7f4ebf7;
+  background:#fdf0d5f7;
   border-bottom:1px solid #0000;
   position:sticky;
   top:0
@@ -398,7 +401,7 @@ em {
 }
 
 .brand-dot {
-  color:#b83e2e
+  color:#5b1111
 }
 
 .wordmark small {
@@ -432,7 +435,7 @@ em {
 }
 
 .icon-button:hover {
-  color:#a33a2e
+  color:#5b1111
 }
 
 .menu-button {
@@ -511,7 +514,7 @@ em {
 }
 
 .menu-columns section>a:hover {
-  color:#a33a2e
+  color:#5b1111
 }
 
 .menu-columns section>a small {
@@ -598,7 +601,7 @@ em {
 }
 
 .search-results>a:hover {
-  color:#a33a2e
+  color:#5b1111
 }
 
 .home-hero {
@@ -655,12 +658,12 @@ em {
 }
 
 .hero-copy h1 em {
-  color:#bd4838;
+  color:#5b1111;
   font-size:1.1em
 }
 
 .hero-copy h1>span {
-  color:#bd4838
+  color:#5b1111
 }
 
 .hero-copy p {
@@ -808,7 +811,7 @@ em {
 }
 
 .community-inner>.eyebrow {
-  color:#d3ccbb;
+  color:#d6ccb5;
   grid-column:1/-1
 }
 
@@ -830,7 +833,7 @@ em {
 }
 
 .community-inner p {
-  color:#e0dacc;
+  color:#e5dac1;
   font-size:17px
 }
 
@@ -839,7 +842,7 @@ em {
 }
 
 .community-asterisk {
-  color:#34332b;
+  color:#272726;
   pointer-events:none;
   font-size:460px;
   line-height:1;
@@ -883,7 +886,7 @@ em {
 }
 
 .event-card small {
-  color:#696559;
+  color:#69655b;
   margin-top:12px;
   font-size:12px;
   display:block
@@ -973,11 +976,11 @@ em {
 }
 
 .education-copy h2 em {
-  color:#a83b2b
+  color:#5b1111
 }
 
 .education-copy p {
-  color:#5b584e;
+  color:#5b5850;
   max-width:420px
 }
 
@@ -1005,7 +1008,7 @@ em {
 }
 
 .guide-number {
-  color:#8b8373;
+  color:#898376;
   font:italic 34px Georgia
 }
 
@@ -1015,14 +1018,14 @@ em {
 }
 
 .guide-card p {
-  color:#686255;
+  color:#666259;
   max-width:400px;
   margin-bottom:24px;
   font-size:14px
 }
 
 .guide-card:hover h3 {
-  color:#a33a2e
+  color:#5b1111
 }
 
 .guide-card .text-link {
@@ -1035,7 +1038,7 @@ em {
 }
 
 .publication-columns {
-  border-top:1px solid #aaa052;
+  border-top:1px solid #fdf0d54d;
   grid-template-columns:1fr 1fr;
   gap:80px;
   padding-top:40px;
@@ -1086,11 +1089,11 @@ em {
 }
 
 .news-item:hover h3 {
-  color:#a33a2e
+  color:#5b1111
 }
 
 .breadcrumbs {
-  color:#6e685b;
+  color:#6c685e;
   flex-wrap:wrap;
   gap:12px;
   margin-bottom:40px;
@@ -1118,7 +1121,7 @@ em {
 }
 
 .page-intro>p {
-  color:#656052;
+  color:#636057;
   max-width:650px;
   margin-top:28px;
   font-size:20px;
@@ -1159,7 +1162,7 @@ em {
 }
 
 .prose p {
-  color:#585448;
+  color:#56544d;
   font-size:17px;
   line-height:1.85
 }
@@ -1215,7 +1218,7 @@ em {
 }
 
 .principle-grid p {
-  color:#686255;
+  color:#666259;
   font-size:15px
 }
 
@@ -1342,7 +1345,7 @@ em {
   color:var(--ink);
   background:0 0;
   border:0;
-  border-bottom:1px solid #8b8373;
+  border-bottom:1px solid #898376;
   border-radius:0;
   padding:11px 0;
   font-size:13px;
@@ -1350,7 +1353,7 @@ em {
 }
 
 .result-count {
-  color:#6c6557;
+  color:#69655c;
   padding:20px 0;
   font-size:12px
 }
@@ -1389,7 +1392,7 @@ em {
 }
 
 .reading-body p {
-  color:#686255;
+  color:#666259;
   font-size:14px
 }
 
@@ -1468,7 +1471,7 @@ em {
 }
 
 .article-body p {
-  color:#585448;
+  color:#56544d;
   font-size:18px;
   line-height:1.85
 }
@@ -1504,7 +1507,7 @@ em {
 }
 
 .formation-main p {
-  color:#ded8c9;
+  color:#e3d8c0;
   max-width:500px
 }
 
@@ -1513,7 +1516,7 @@ em {
 }
 
 .rule-diagram {
-  border-left:1px solid #6c6859;
+  border-left:1px solid #6b685e;
   padding-left:60px
 }
 
@@ -1559,7 +1562,7 @@ em {
 }
 
 .status-dot {
-  background:#a53d2b;
+  background:#5b1111;
   border-radius:50%;
   flex-shrink:0;
   width:8px;
@@ -1585,7 +1588,7 @@ em {
 }
 
 .event-hero h1 em {
-  color:#973c2c
+  color:#5b1111
 }
 
 .event-hero h2 {
@@ -1641,7 +1644,7 @@ em {
 .event-side dt {
   text-transform:uppercase;
   letter-spacing:.04em;
-  color:#746d5d;
+  color:#716d63;
   margin-top:25px;
   font-size:11px
 }
@@ -1652,7 +1655,7 @@ em {
 }
 
 .small-note {
-  color:#756d5d;
+  color:#726d63;
   font-size:12px
 }
 
@@ -1704,7 +1707,7 @@ em {
 }
 
 .contact-grid>div>p {
-  color:#686255;
+  color:#666259;
   max-width:390px;
   margin-top:25px;
   font-size:14px
@@ -1726,7 +1729,7 @@ em {
   color:inherit;
   background:0 0;
   border:0;
-  border-bottom:1px solid #8c8373;
+  border-bottom:1px solid #898476;
   border-radius:0;
   padding:12px 0;
   font-size:15px;
@@ -1812,12 +1815,12 @@ em {
 }
 
 .newsletter p {
-  color:#d5cfc0;
+  color:#d9cfb8;
   font-size:14px
 }
 
 .newsletter-form input {
-  border-color:#9f9887
+  border-color:#9f9888
 }
 
 .newsletter-form input::placeholder {
@@ -1861,7 +1864,7 @@ em {
 
 .footer-bottom {
   border-top:1px solid var(--line);
-  color:#756d60;
+  color:#726e63;
   justify-content:space-between;
   align-items:baseline;
   gap:30px;
@@ -1891,7 +1894,7 @@ em {
 }
 
 .academy-intro p {
-  color:#6d6556;
+  color:#69665c;
   font-size:19px
 }
 
@@ -1915,7 +1918,7 @@ em {
 }
 
 .progressline span {
-  background:#af4533;
+  background:#5b1111;
   height:100%;
   transition:width .2s;
   display:block
@@ -1930,7 +1933,7 @@ em {
   border:0;
   border-bottom:1px solid var(--line);
   text-align:left;
-  color:#635b4c;
+  color:#5f5c53;
   background:0 0;
   padding:17px 13px;
   font-size:13px;
@@ -1959,7 +1962,7 @@ em {
 
 .example {
   background:var(--soft);
-  border-left:3px solid #ae4835;
+  border-left:3px solid #5b1111;
   margin:25px 0;
   padding:24px 28px
 }
@@ -2016,7 +2019,7 @@ em {
 }
 
 .sim [data-slot=slider-track] {
-  background:#c7bfa9
+  background:#c8bfaa
 }
 
 .sim [data-slot=slider-range] {
@@ -2051,7 +2054,7 @@ em {
 }
 
 .sim small,.source {
-  color:#6b6251;
+  color:#666359;
   font-size:12px
 }
 
@@ -2114,7 +2117,7 @@ em {
 }
 
 .alliance-grid .eyebrow {
-  color:#756d5d
+  color:#726d63
 }
 
 .alliance-grid h3 {
@@ -2123,7 +2126,7 @@ em {
 }
 
 .alliance-grid p {
-  color:#4f4b41;
+  color:#4d4b45;
   max-width:560px;
   font-size:16px
 }
@@ -2188,7 +2191,7 @@ em {
 .org-label {
   letter-spacing:.13em;
   text-transform:uppercase;
-  color:#756d5d;
+  color:#726d63;
   margin-bottom:6px;
   font:600 10px/1.5 Arial,sans-serif;
   display:block
@@ -2201,7 +2204,7 @@ em {
 }
 
 .org-grid li {
-  color:#4f4b41;
+  color:#4d4b45;
   padding:3px 0;
   font-size:15px
 }
@@ -2896,7 +2899,7 @@ em {
     gap:45px
   }
   .purpose-grid>div+div {
-    border-top:1px solid #aaa052;
+    border-top:1px solid #fdf0d54d;
     padding-top:35px
   }
   .purpose-grid h2 {
@@ -3023,7 +3026,7 @@ em {
     font-size:46px
   }
   .rule-diagram {
-    border-top:1px solid #6c6859;
+    border-top:1px solid #6b685e;
     border-left:0;
     padding:30px 0 0
   }
@@ -3686,4 +3689,99 @@ em {
   .alliance-grid h3 {
     font-size:28px
   }
+}
+
+/* ── Paleta vino / crema / azul marino / tinta ──
+   Las franjas que antes eran amarillas ahora son azul marino y las coral,
+   vino: ambas llevan texto crema. */
+.button,
+.button.yellow,
+.skip-link,
+.publication-columns .button:hover,
+.question-band .button:hover {
+  color:var(--cream)
+}
+
+.button:hover {
+  background:var(--ink);
+  color:var(--cream)
+}
+
+.question-band .button,
+.publication-columns .button {
+  background:var(--cream);
+  color:var(--ink)
+}
+
+.question-band .button:hover,
+.publication-columns .button:hover {
+  background:var(--navy);
+  color:var(--cream)
+}
+
+::selection {
+  background:var(--navy);
+  color:var(--cream)
+}
+
+.purpose-section,
+.publications-band,
+.event-hero,
+.side-note,
+.org-board,
+.question-band,
+.education-art,
+.event-facts span {
+  color:var(--cream)
+}
+
+:is(.purpose-section,.publications-band,.event-hero,.side-note,.org-board,.question-band,.education-art)
+  :is(p,li,small,dt,dd,h1,h2,h3,h4,span,a,.eyebrow,.breadcrumbs,.breadcrumbs a) {
+  color:inherit
+}
+
+.event-facts span {
+  border-color:#fdf0d580
+}
+
+.event-hero h1 em {
+  color:#f3c9b8
+}
+
+.community-inner h2 em,
+.rule-diagram small {
+  color:#f3c9b8
+}
+
+.rule-diagram b {
+  color:var(--cream)
+}
+
+.orbit:before {
+  background:var(--navy)
+}
+
+.lesson-controls button:hover:not(:disabled),
+.quiz button:hover {
+  background:var(--soft);
+  color:var(--ink)
+}
+
+.org-coordinators {
+  background:var(--soft);
+  color:var(--ink)
+}
+
+.org-coordinators :is(li,.eyebrow) {
+  color:var(--ink)
+}
+
+:is(.publications-band,.question-band) .button,
+:is(.publications-band,.question-band) .button span {
+  color:var(--ink)
+}
+
+:is(.publications-band,.question-band) .button:hover,
+:is(.publications-band,.question-band) .button:hover span {
+  color:var(--cream)
 }
